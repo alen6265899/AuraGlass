@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sources_audio_title">オーディオソース</string>
+    <string name="sources_download_title">ダウンロードソース</string>
+    <string name="sources_audio_footer">各曲について上から順に確認されます。曲を持っている最初のソースで再生されます。矢印で順序を変更できます。</string>
+    <string name="sources_download_footer">上から順に確認されます。曲を持っている最初のソースがファイルを提供します。矢印で順序を変更できます。</string>
+    <string name="sources_spotify">Spotify</string>
+    <string name="sources_spotify_detail">上にあるどのソースにも曲がない場合に再生されます</string>
+    <string name="sources_ready">準備完了</string>
+    <string name="sources_details_show">詳細を表示</string>
+    <string name="sources_details_hide">詳細を非表示</string>
+    <string name="sources_detail_version">バージョン %1$s · 作者 %2$s</string>
+    <string name="sources_last_used">最後: %1$s、%2$s</string>
+    <string name="sources_open">拡張機能を開く</string>
+    <string name="sources_order_hint">ソースは設定（再生、ダウンロード）で設定された順序で確認されます。</string>
+    <string name="sources_below_spotify">確認されません: Spotify が上にあります</string>
+    <string name="source_pick_title">ソース</string>
+    <string name="source_pick_detail">Myspoti を再起動するまで、この曲と次の曲を選んだソースから再生します。設定の順序はそのまま保持されます。</string>
+    <string name="source_pick_playing">再生中</string>
+    <string name="source_pick_temporary">一時的: Myspoti を再起動するまで最優先</string>
+    <string name="source_pick_reset">自分の順序に戻す</string>
+    <string name="source_pick_reset_detail">設定 → 再生で設定した順序</string>
+    <string name="source_pick_tag">一時的</string>
+    <string name="source_pick_missing">%1$s にはこの曲がありません: 再生中のソースのまま続行し、順序は変更されません。</string>
+    <string name="source_pick_next">%1$s は次の曲から再生します: この曲は現在のまま再生が続きます。</string>
+    <string name="source_pick_active">このセッションの一時的な選択: Myspoti を再起動するまで %1$s が最初に確認されます。</string>
+</resources>

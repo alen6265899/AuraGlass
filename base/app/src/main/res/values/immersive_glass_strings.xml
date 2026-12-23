@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_liquid_glass_title">Liquid Glass</string>
+    <string name="settings_liquid_glass_detail">Bars bend and reflect the page behind them, like glass</string>
+    <string name="settings_liquid_glass_studio_detail">Customize presets, blur, lens refraction, tint, rim light &amp; more</string>
+    <string name="settings_liquid_glass_unsupported">Needs Android 12 or later</string>
+    <string name="settings_liquid_glass_reduced">Frosted instead while the phone reduces blur or animations</string>
+    <string name="immersive_expand_tab_bar">Show all tabs</string>
+    <string name="lg_presets">Presets</string>
+    <string name="lg_tint_color">Glass Tint</string>
+    <string name="lg_blur">Blur Strength</string>
+    <string name="lg_refraction">Lens Refraction</string>
+    <string name="lg_opacity">Glass Opacity</string>
+    <string name="lg_saturation">Vibrancy / Saturation</string>
+    <string name="lg_brightness">Backdrop Brightness</string>
+    <string name="lg_rim_alpha">Specular Rim Light</string>
+    <string name="lg_rim_width">Rim Thickness</string>
+    <string name="lg_shadow">Drop Shadow</string>
+    <string name="lg_press_bulge">Press Lens Bulge</string>
+    <string name="lg_chromatic">Chromatic Aberration</string>
+    <string name="lg_chromatic_detail">Subtle RGB prism dispersion along curved glass edges</string>
+    <string name="lg_adaptive_large">Adaptive Sheet Opacity</string>
+    <string name="lg_adaptive_large_detail">Automatically darken large sheets so text stays readable</string>
+    <string name="lg_reset">Reset Liquid Glass to Defaults</string>
+    <string name="lg_preview_label">Live Glass Preview</string>
+    <string name="lg_preview_sub">Drag sliders below to tune refraction &amp; glow</string>
+    <string name="settings_surface_theme">Appearance Theme</string>
+</resources>

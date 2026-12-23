@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AuraGlass adaptive icon foreground: frosted liquid-glass orb with specular rim and luminous equalizer prism. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer glass lens disk -->
+    <path
+        android:pathData="M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24 Z"
+        android:fillColor="#26FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeColor="#88E0F2FE" />
+
+    <!-- Inner subtle dark tint for contrast -->
+    <path
+        android:pathData="M54,27 A27,27 0 1,0 54,81 A27,27 0 1,0 54,27 Z"
+        android:fillColor="#440C142B" />
+
+    <!-- Top-left specular glass reflection arc -->
+    <path
+        android:pathData="M31.5,48 A24,24 0 0,1 66,30.5"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Luminous liquid-glass prism audio bars (cyan -> violet) -->
+    <path
+        android:pathData="M39,50 L39,58 M46.5,42 L46.5,66 M54,36 L54,72 M61.5,44 L61.5,64 M69,49 L69,59"
+        android:strokeWidth="5.0"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="36"
+                android:startY="36"
+                android:endX="72"
+                android:endY="72"
+                android:type="linear">
+                <item android:color="#FF67E8F9" android:offset="0.0" />
+                <item android:color="#FF38BDF8" android:offset="0.48" />
+                <item android:color="#FFC084FC" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Bottom-right soft caustic highlight -->
+    <path
+        android:pathData="M43,75.5 A24,24 0 0,0 74.5,62"
+        android:strokeColor="#5538BDF8"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+</vector>

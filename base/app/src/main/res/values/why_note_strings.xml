@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The extension engine's fixed notes in "Why this source?" (WhySourceSheet); its log keeps them in English. -->
+<resources>
+    <string name="why_note_picked">picked in the player for this session</string>
+    <string name="why_note_goes_on">the song goes on where it played</string>
+    <string name="why_note_recent_miss">Spotify: no extension had it under a minute ago, not asked again</string>
+    <string name="why_note_no_source">Spotify: no source to ask</string>
+    <string name="why_note_none_had">Spotify: no extension had it</string>
+    <string name="why_note_refused">asked the extensions again: its address was refused (expired or gone)</string>
+    <string name="why_note_set_aside">set aside: %1$s</string>
+    <string name="why_note_inactive">inactive: %1$s</string>
+    <string name="why_note_not_needed">not needed: another source answered first</string>
+    <string name="why_note_no_isrc">Spotify: no ISRC yet (Spotify not ready)</string>
+    <string name="why_note_disabled">turned off</string>
+    <string name="why_note_disabled_detail">turned off: %1$s</string>
+    <string name="why_note_below_spotify">ordered below Spotify</string>
+    <string name="why_note_starting">still starting</string>
+    <string name="why_note_busy">busy: %1$s</string>
+    <string name="why_note_scan_cancelled">manual scan cancelled</string>
+</resources>

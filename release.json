@@ -1,0 +1,11 @@
+{
+  "version": "3.0.0-auraglass.1",
+  "versionCode": 2000,
+  "applicationId": "com.alen.auraglass",
+  "upstream": "ForUltraplayer/SPOTIFY_ANDROID",
+  "upstreamCommit": "95a24e7e4de82ec89d4ec11d5b05b146c44d78e7",
+  "deviceValidation": "pending",
+  "channel": "stable",
+  "updateRepository": "alen6265899/AuraGlass",
+  "upstreamTag": "v2.4.0"
+}
